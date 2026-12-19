@@ -1,0 +1,702 @@
+{
+ "texts": 116,
+ "mismatches": 0,
+ "results": [
+  {
+   "text": "Hello, world! How are you today?",
+   "ok": true,
+   "hf": 10,
+   "gguf": 10
+  },
+  {
+   "text": "Hyvää huomenta! Mitä kuuluu?",
+   "ok": true,
+   "hf": 12,
+   "gguf": 12
+  },
+  {
+   "text": "Grüß Gott, wie geht's? Straße, Größe, Äpfel.",
+   "ok": true,
+   "hf": 18,
+   "gguf": 18
+  },
+  {
+   "text": "Où est la bibliothèque ? C'est à côté de l'école.",
+   "ok": true,
+   "hf": 15,
+   "gguf": 15
+  },
+  {
+   "text": "Zażółć gęślą jaźń. Dzień dobry!",
+   "ok": true,
+   "hf": 19,
+   "gguf": 19
+  },
+  {
+   "text": "Hei! Hvordan går det? Blåbærsyltetøy.",
+   "ok": true,
+   "hf": 19,
+   "gguf": 19
+  },
+  {
+   "text": "Καλημέρα, τι κάνεις;",
+   "ok": true,
+   "hf": 11,
+   "gguf": 11
+  },
+  {
+   "text": "Добрий день! Як справи?",
+   "ok": true,
+   "hf": 10,
+   "gguf": 10
+  },
+  {
+   "text": "Bună ziua, ce mai faci?",
+   "ok": true,
+   "hf": 11,
+   "gguf": 11
+  },
+  {
+   "text": "def f(x):\n    return x  *  2\n\n\n\tif   x:\n\t\tpass",
+   "ok": true,
+   "hf": 21,
+   "gguf": 21
+  },
+  {
+   "text": "a  b   c    d     e      f       g        h",
+   "ok": true,
+   "hf": 16,
+   "gguf": 16
+  },
+  {
+   "text": "   leading spaces and trailing   ",
+   "ok": true,
+   "hf": 7,
+   "gguf": 7
+  },
+  {
+   "text": "1234567890 3.14159 1e-9 0x1F",
+   "ok": true,
+   "hf": 29,
+   "gguf": 29
+  },
+  {
+   "text": "emoji 🙂🚀 and CJK 中文 日本語",
+   "ok": true,
+   "hf": 17,
+   "gguf": 17
+  },
+  {
+   "text": "<|user_start|>Hei!<|user_end|><|assistant_start|>Hallo<|assistant_end|>",
+   "ok": true,
+   "hf": 10,
+   "gguf": 10
+  },
+  {
+   "text": "<|tools_prefix|>[{\"get_weather\": {\"city\": \"Oslo\"}}]<|tools_suffix|>",
+   "ok": true,
+   "hf": 17,
+   "gguf": 17
+  },
+  {
+   "text": "---\nlicense: apache-2.0\npipeline_tag: image-text-to-text\nlibrary_name: transformers\ntags:\n  - multilingual\n  - multimodal\n  - switzerland\n  - swiss-ai\n  - apertus\ngated: auto\nextra_gated_prompt: >-\n  ",
+   "ok": true,
+   "hf": 135,
+   "gguf": 135
+  },
+  {
+   "text": "\n  By clicking \"Agree\" you accept to share your contact information (email and username) with the repository authors. The Apertus v1․5 privacy policy relating to the use of your contact information is",
+   "ok": true,
+   "hf": 141,
+   "gguf": 141
+  },
+  {
+   "text": "# Apertus 1.5",
+   "ok": true,
+   "hf": 8,
+   "gguf": 8
+  },
+  {
+   "text": "[![arXiv](https://img.shields.io/badge/arXiv-2610.15542-b31b1b.svg)](https://arxiv.org/abs/2610.15542) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-2610.15542-FFD21E.svg)](https://hugg",
+   "ok": true,
+   "hf": 115,
+   "gguf": 115
+  },
+  {
+   "text": "## Table of Contents",
+   "ok": true,
+   "hf": 5,
+   "gguf": 5
+  },
+  {
+   "text": "1. [Table of Contents](#table-of-contents)\n2. [Model Summary](#model-summary)\n3. [Key Features](#key-features)\n4. [How to Use](#how-to-use)\n5. [Evaluation](#evaluation)\n6. [Training](#training)\n7. [Li",
+   "ok": true,
+   "hf": 97,
+   "gguf": 97
+  },
+  {
+   "text": "## Model Summary",
+   "ok": true,
+   "hf": 4,
+   "gguf": 4
+  },
+  {
+   "text": "Apertus 1.5 is a family of 8B and 70B parameter language models designed to advance the state of multilingual, multimodal, fully open, and transparent AI. The models support a wide range of languages,",
+   "ok": true,
+   "hf": 86,
+   "gguf": 86
+  },
+  {
+   "text": "The released models are the result of continued pretraining of Apertus 1.0, adding a multimodal mix of 4T tokens to the 8B model and 2T tokens to the 70B model. Apertus 1.5 thus uses the same architec",
+   "ok": true,
+   "hf": 126,
+   "gguf": 126
+  },
+  {
+   "text": "As a first in the Apertus family, the Apertus 1.5 models support multimodal inputs. The model takes images, audio, and text as input and generates text. This enables many new exciting use cases for ou",
+   "ok": true,
+   "hf": 49,
+   "gguf": 49
+  },
+  {
+   "text": "## Key Features",
+   "ok": true,
+   "hf": 4,
+   "gguf": 4
+  },
+  {
+   "text": "- **Fully Open Model:** Open weights + open data + open values + full training details including all data and training recipes.\n- **Massively Multilingual:** Supporting a large variety of languages.\n-",
+   "ok": true,
+   "hf": 241,
+   "gguf": 241
+  },
+  {
+   "text": "The technical report with further details along with benchmark results, training pipelines, and intermediate checkpoints will be published in the coming weeks.",
+   "ok": true,
+   "hf": 27,
+   "gguf": 27
+  },
+  {
+   "text": "## How to Use",
+   "ok": true,
+   "hf": 5,
+   "gguf": 5
+  },
+  {
+   "text": "Users of Apertus can find instructions on getting started with desktop software and cloud providers on our website. Please visit the [documentation](https://apertus-ai.org/pages/documentation/) page i",
+   "ok": true,
+   "hf": 49,
+   "gguf": 49
+  },
+  {
+   "text": "Deployment of the models is supported in the following open source frameworks: [Transformers](https://github.com/huggingface/transformers), [vLLM](https://github.com/vllm-project/vllm).",
+   "ok": true,
+   "hf": 47,
+   "gguf": 47
+  },
+  {
+   "text": "### vLLM",
+   "ok": true,
+   "hf": 5,
+   "gguf": 5
+  },
+  {
+   "text": "We are currently working on adding support for our models to upstream vLLM and transformers releases. In the meantime, you can use our modified version of [vLLM](https://github.com/swiss-ai/vllm/tree/",
+   "ok": true,
+   "hf": 258,
+   "gguf": 258
+  },
+  {
+   "text": "- amd64 architecture:",
+   "ok": true,
+   "hf": 8,
+   "gguf": 8
+  },
+  {
+   "text": "  ```bash\n  docker pull ghcr.io/swiss-ai/vllm_apertus_1.5_release:latest-amd64\n  ```",
+   "ok": true,
+   "hf": 36,
+   "gguf": 36
+  },
+  {
+   "text": "- arm64 architecture:",
+   "ok": true,
+   "hf": 7,
+   "gguf": 7
+  },
+  {
+   "text": "  ```bash\n  docker pull ghcr.io/swiss-ai/vllm_apertus_1.5_release:latest-arm64\n  ```",
+   "ok": true,
+   "hf": 35,
+   "gguf": 35
+  },
+  {
+   "text": "You can use the following commands to run the models with vLLM:",
+   "ok": true,
+   "hf": 16,
+   "gguf": 16
+  },
+  {
+   "text": "- 8B model:",
+   "ok": true,
+   "hf": 7,
+   "gguf": 7
+  },
+  {
+   "text": "  ```bash\n  vllm serve swiss-ai/Apertus-v1.5-8B \\\n    --chat-template-content-format string \\\n    --gpu-memory-utilization 0.6 \\\n    --max-model-len 262144 \\\n    --enable-auto-tool-choice \\\n    --tool",
+   "ok": true,
+   "hf": 76,
+   "gguf": 76
+  },
+  {
+   "text": "- 70B model:",
+   "ok": true,
+   "hf": 8,
+   "gguf": 8
+  },
+  {
+   "text": "  ```bash\n  vllm serve swiss-ai/Apertus-v1.5-70B \\\n    --chat-template-content-format string \\\n    --tensor-parallel-size 4 \\\n    --gpu-memory-utilization 0.8 \\\n    --max-model-len 262144 \\\n    --enab",
+   "ok": true,
+   "hf": 87,
+   "gguf": 87
+  },
+  {
+   "text": "Depending on your hardware, you may need to adjust `--tensor-parallel-size`, `--gpu-memory-utilization`, and `--max-model-len` (e.g. lower `--max-model-len` if you run out of memory). On some hardware",
+   "ok": true,
+   "hf": 105,
+   "gguf": 105
+  },
+  {
+   "text": "<details>\n<summary>Instructions for Launching Apertus 1.5 with Thinking Mode Enabled</summary>",
+   "ok": true,
+   "hf": 26,
+   "gguf": 26
+  },
+  {
+   "text": "To enable thinking mode, set `--reasoning-parser` and `--default-chat-template-kwargs.enable_thinking` as shown below. The tool-call flags are intentionally omitted: tool calling is unsupported in thi",
+   "ok": true,
+   "hf": 54,
+   "gguf": 54
+  },
+  {
+   "text": "- 8B model:",
+   "ok": true,
+   "hf": 7,
+   "gguf": 7
+  },
+  {
+   "text": "  ```bash\n  vllm serve swiss-ai/Apertus-v1.5-8B \\\n    --served-model-name swiss-ai/Apertus-v1.5-8B-thinking \\\n    --chat-template-content-format string \\\n    --gpu-memory-utilization 0.6 \\\n    --max-m",
+   "ok": true,
+   "hf": 105,
+   "gguf": 105
+  },
+  {
+   "text": "- 70B model:",
+   "ok": true,
+   "hf": 8,
+   "gguf": 8
+  },
+  {
+   "text": "  ```bash\n  vllm serve swiss-ai/Apertus-v1.5-70B \\\n    --served-model-name swiss-ai/Apertus-v1.5-70B-thinking \\\n    --chat-template-content-format string \\\n    --tensor-parallel-size 4 \\\n    --gpu-mem",
+   "ok": true,
+   "hf": 117,
+   "gguf": 117
+  },
+  {
+   "text": "</details>",
+   "ok": true,
+   "hf": 4,
+   "gguf": 4
+  },
+  {
+   "text": "### Transformers",
+   "ok": true,
+   "hf": 4,
+   "gguf": 4
+  },
+  {
+   "text": "Apertus 1.5 accepts interleaved text, image, and audio inputs and generates text. The model does not generate audio or images.",
+   "ok": true,
+   "hf": 31,
+   "gguf": 31
+  },
+  {
+   "text": "The integration is not yet part of a released Transformers version (upstreaming is in progress). Until then, install transformers from our branch:",
+   "ok": true,
+   "hf": 31,
+   "gguf": 31
+  },
+  {
+   "text": "```bash\npip install \"transformers[torch,vision,audio] @ git+https://github.com/swiss-ai/transformers.git@3797303dda74844e3d1f8977ff5518bb91f818b4\"\n```",
+   "ok": true,
+   "hf": 71,
+   "gguf": 71
+  },
+  {
+   "text": "Load the processor and model once. The same code works for both released sizes:",
+   "ok": true,
+   "hf": 17,
+   "gguf": 17
+  },
+  {
+   "text": "```python\nimport torch\nfrom transformers import AutoModelForMultimodalLM, AutoProcessor",
+   "ok": true,
+   "hf": 21,
+   "gguf": 21
+  },
+  {
+   "text": "MODEL_ID = \"swiss-ai/Apertus-v1.5-8B\"  # or \"swiss-ai/Apertus-v1.5-70B\"",
+   "ok": true,
+   "hf": 41,
+   "gguf": 41
+  },
+  {
+   "text": "processor = AutoProcessor.from_pretrained(MODEL_ID)\nmodel = AutoModelForMultimodalLM.from_pretrained(\n    MODEL_ID, dtype=\"auto\", device_map=\"auto\"\n).eval()",
+   "ok": true,
+   "hf": 45,
+   "gguf": 45
+  },
+  {
+   "text": "\ndef generate(messages, max_new_tokens=256, **template_kwargs):\n    inputs = processor.apply_chat_template(\n        messages,\n        add_generation_prompt=True,\n        tokenize=True,\n        return_",
+   "ok": true,
+   "hf": 122,
+   "gguf": 122
+  },
+  {
+   "text": "### Text",
+   "ok": true,
+   "hf": 3,
+   "gguf": 3
+  },
+  {
+   "text": "```python\nmessages = [\n    {\"role\": \"system\", \"content\": \"You are a concise and helpful assistant.\"},\n    {\"role\": \"user\", \"content\": \"Explain why the sky appears blue in one sentence.\"},\n]",
+   "ok": true,
+   "hf": 51,
+   "gguf": 51
+  },
+  {
+   "text": "print(generate(messages))\n```",
+   "ok": true,
+   "hf": 8,
+   "gguf": 8
+  },
+  {
+   "text": "### Image",
+   "ok": true,
+   "hf": 3,
+   "gguf": 3
+  },
+  {
+   "text": "Images can be supplied as URLs, local paths, PIL images, or arrays:",
+   "ok": true,
+   "hf": 17,
+   "gguf": 17
+  },
+  {
+   "text": "```python\nmessages = [\n    {\n        \"role\": \"user\",\n        \"content\": [\n            {\n                \"type\": \"image\",\n                \"url\": \"https://huggingface.co/datasets/huggingface/documentati",
+   "ok": true,
+   "hf": 84,
+   "gguf": 84
+  },
+  {
+   "text": "print(generate(messages))\n```",
+   "ok": true,
+   "hf": 8,
+   "gguf": 8
+  },
+  {
+   "text": "### Audio",
+   "ok": true,
+   "hf": 3,
+   "gguf": 3
+  },
+  {
+   "text": "Audio files referenced by URL or local path are decoded and resampled to 24 kHz automatically; in-memory waveforms are accepted as mono NumPy arrays already sampled at 24 kHz:",
+   "ok": true,
+   "hf": 42,
+   "gguf": 42
+  },
+  {
+   "text": "```python\nmessages = [\n    {\n        \"role\": \"user\",\n        \"content\": [\n            {\"type\": \"text\", \"text\": \"Summarize what is said in this audio clip.\"},\n            {\n                \"type\": \"aud",
+   "ok": true,
+   "hf": 96,
+   "gguf": 96
+  },
+  {
+   "text": "print(generate(messages))\n```",
+   "ok": true,
+   "hf": 8,
+   "gguf": 8
+  },
+  {
+   "text": "### Batching",
+   "ok": true,
+   "hf": 4,
+   "gguf": 4
+  },
+  {
+   "text": "A batch may mix prompts with different numbers and kinds of media. The shipped tokenizer defaults to the left padding that batched generation requires:",
+   "ok": true,
+   "hf": 28,
+   "gguf": 28
+  },
+  {
+   "text": "```python\nconversations = [\n    [\n        {\n            \"role\": \"user\",\n            \"content\": [\n                {\n                    \"type\": \"image\",\n                    \"url\": \"https://huggingface.",
+   "ok": true,
+   "hf": 112,
+   "gguf": 112
+  },
+  {
+   "text": "inputs = processor.apply_chat_template(\n    conversations,\n    add_generation_prompt=True,\n    tokenize=True,\n    return_dict=True,\n    return_tensors=\"pt\",\n    processor_kwargs={\"padding\": True},\n).t",
+   "ok": true,
+   "hf": 50,
+   "gguf": 50
+  },
+  {
+   "text": "with torch.inference_mode():\n    output_ids = model.generate(**inputs, max_new_tokens=256)",
+   "ok": true,
+   "hf": 24,
+   "gguf": 24
+  },
+  {
+   "text": "print(processor.batch_decode(output_ids[:, inputs[\"input_ids\"].shape[-1]:], skip_special_tokens=True))\n```",
+   "ok": true,
+   "hf": 26,
+   "gguf": 26
+  },
+  {
+   "text": "### Thinking mode",
+   "ok": true,
+   "hf": 4,
+   "gguf": 4
+  },
+  {
+   "text": "Thinking is turned off by default. Pass `enable_thinking=True` to `apply_chat_template` to activate it; the model then reasons between the `<|inner_prefix|>` and `<|inner_suffix|>` tokens before its v",
+   "ok": true,
+   "hf": 45,
+   "gguf": 45
+  },
+  {
+   "text": "```python\nmessages = [\n    {\"role\": \"user\", \"content\": \"A bat and a ball cost 1.10 CHF together. The bat costs 1 CHF more than the ball. What does the ball cost?\"},\n]",
+   "ok": true,
+   "hf": 53,
+   "gguf": 53
+  },
+  {
+   "text": "print(generate(messages, enable_thinking=True, max_new_tokens=2048))\n```",
+   "ok": true,
+   "hf": 22,
+   "gguf": 22
+  },
+  {
+   "text": "Budget generously for `max_new_tokens` in thinking mode: the reasoning can be several times longer than the visible answer, and a truncated generation may end before the answer begins. The reasoning m",
+   "ok": true,
+   "hf": 66,
+   "gguf": 66
+  },
+  {
+   "text": "### Input notes",
+   "ok": true,
+   "hf": 4,
+   "gguf": 4
+  },
+  {
+   "text": "- Each image or audio content block corresponds to exactly one media item; placeholder/media count mismatches raise an error instead of being silently reassigned.\n- Audio contributes 40 tokens per sec",
+   "ok": true,
+   "hf": 163,
+   "gguf": 163
+  },
+  {
+   "text": "## Evaluation",
+   "ok": true,
+   "hf": 3,
+   "gguf": 3
+  },
+  {
+   "text": "Detailed benchmark evaluations for the pretraining and post-training phases, multilingual evaluations, and long-context evaluations from the original Apertus release will be provided in the technical ",
+   "ok": true,
+   "hf": 38,
+   "gguf": 38
+  },
+  {
+   "text": "![Text Performance](https://raw.githubusercontent.com/swiss-ai/model-cards-assets/main/apertus_1.5/text_performance_plot.png)",
+   "ok": true,
+   "hf": 34,
+   "gguf": 34
+  },
+  {
+   "text": "Text benchmarks cover various domains like knowledge (MMLU, MMLU-Pro, AGIEval, ARC-Challenge, TruthfulQA, CommonsenseQA, SQuAD v2, HellaSwag), instruction following (IFEval, Multi-IF, IFBench), chat (",
+   "ok": true,
+   "hf": 227,
+   "gguf": 227
+  },
+  {
+   "text": "![Visual Performance](https://raw.githubusercontent.com/swiss-ai/model-cards-assets/main/apertus_1.5/visual_performance_plot.png)",
+   "ok": true,
+   "hf": 35,
+   "gguf": 35
+  },
+  {
+   "text": "Image benchmarks cover general VQA and perception (GQA, MMStar, RealWorldQA, VQAv2, V\\*Bench, CountBench), robustness and bias (MMVP, VLMs-Are-Biased, VLMsAreBlind), documents and OCR (ChartQA, DocVQA",
+   "ok": true,
+   "hf": 192,
+   "gguf": 192
+  },
+  {
+   "text": "## Training",
+   "ok": true,
+   "hf": 3,
+   "gguf": 3
+  },
+  {
+   "text": "### Model",
+   "ok": true,
+   "hf": 3,
+   "gguf": 3
+  },
+  {
+   "text": "- **Architecture:** Transformer decoder\n- **Pretraining tokens:** 17T for the 70B model, 19T for the 8B model\n- **Precision:** bfloat16",
+   "ok": true,
+   "hf": 48,
+   "gguf": 48
+  },
+  {
+   "text": "## Limitations",
+   "ok": true,
+   "hf": 3,
+   "gguf": 3
+  },
+  {
+   "text": "Apertus can produce text on a variety of topics, but the generated content may not always be factually accurate, logically consistent, or free from biases present in the training data. These models sh",
+   "ok": true,
+   "hf": 67,
+   "gguf": 67
+  },
+  {
+   "text": "See the [Apertus Charter](https://apertus-ai.org/pages/charter/) for the alignment principles that govern the responses of the models.",
+   "ok": true,
+   "hf": 34,
+   "gguf": 34
+  },
+  {
+   "text": "## Legal Aspects",
+   "ok": true,
+   "hf": 5,
+   "gguf": 5
+  },
+  {
+   "text": "### EU AI Act Transparency Documentation and Code of Practice",
+   "ok": true,
+   "hf": 12,
+   "gguf": 12
+  },
+  {
+   "text": "Documentation and code of practice for the EU AI Act are available at the following links:",
+   "ok": true,
+   "hf": 19,
+   "gguf": 19
+  },
+  {
+   "text": "- [Apertus_1_5_EU_Public_Summary.pdf](https://github.com/swiss-ai/apertus-legal/blob/main/apertus_1.5/Apertus_1_5_EU_Public_Summary.pdf)\n- [Apertus_1_5_EU_Code_of_Practice.pdf](https://github.com/swis",
+   "ok": true,
+   "hf": 113,
+   "gguf": 113
+  },
+  {
+   "text": "### Data Protection and Copyright Requests",
+   "ok": true,
+   "hf": 8,
+   "gguf": 8
+  },
+  {
+   "text": "For removal requests of personally identifiable information (PII) or of copyrighted content, please contact the respective dataset owners or us directly:",
+   "ok": true,
+   "hf": 28,
+   "gguf": 28
+  },
+  {
+   "text": "- <llm-privacy-requests@swiss-ai.org>\n- <llm-copyright-requests@swiss-ai.org>",
+   "ok": true,
+   "hf": 32,
+   "gguf": 32
+  },
+  {
+   "text": "Currently no output filter is provided. We endeavour to address data protection deletion requests by updating filters in our data pipeline, and providing regular (at least bi-annual) releases to the m",
+   "ok": true,
+   "hf": 58,
+   "gguf": 58
+  },
+  {
+   "text": "## Citation",
+   "ok": true,
+   "hf": 4,
+   "gguf": 4
+  },
+  {
+   "text": "```bibtex\n@techreport{apertus2026,\n    title         = {Apertus 1.5: From Open Text Models to Open Multimodal Reasoners},\n    author        = {{Project Apertus} and\n                     Yixuan Xu and\n",
+   "ok": true,
+   "hf": 1068,
+   "gguf": 1068
+  },
+  {
+   "text": "## Contact",
+   "ok": true,
+   "hf": 3,
+   "gguf": 3
+  },
+  {
+   "text": "To contact us, please use the links at <https://apertus-ai.org/contact/> or send an email to <llm-requests@swiss-ai.org>.\n",
+   "ok": true,
+   "hf": 38,
+   "gguf": 38
+  },
+  {
+   "text": "{%- macro render_typescript_type(param_spec, required_params, is_nullable=false) -%}\n    {%- if param_spec.type == \"array\" -%}\n        {%- if param_spec['items'] -%}\n            {%- if param_spec['ite",
+   "ok": true,
+   "hf": 1033,
+   "gguf": 1033
+  },
+  {
+   "text": "{%- macro render_tools(tools) -%}\n    {%- for tool in tools %}\n        {%- if tool.function %}\n            {%- set tool = tool.function %}\n        {%- endif %}\n        {{- \"// \" + tool.description + \"",
+   "ok": true,
+   "hf": 392,
+   "gguf": 392
+  },
+  {
+   "text": "{{ bos_token }}",
+   "ok": true,
+   "hf": 5,
+   "gguf": 5
+  },
+  {
+   "text": "{%- set system_token = '<|system_start|>' -%}\n{%- set end_system_token = '<|system_end|>' -%}\n{%- set developer_token = '<|developer_start|>' -%}\n{%- set end_developer_token = '<|developer_end|>' -%}\n",
+   "ok": true,
+   "hf": 209,
+   "gguf": 209
+  },
+  {
+   "text": "{%- set ns = namespace(in_assistant=false, in_tool=false, in_inner=false, waiting_for_tool_outputs=false, assistant_format=none) -%}",
+   "ok": true,
+   "hf": 37,
+   "gguf": 37
+  },
+  {
+   "text": "{%- if messages and messages[0].role == 'system' -%}\n    {%- if \"content\" in messages[0] -%}\n        {%- if messages[0].content is string -%}\n            {{ system_token + messages[0].content + end_sy",
+   "ok": true,
+   "hf": 245,
+   "gguf": 245
+  },
+  {
+   "text": "{{ developer_token + 'Deliberation: ' }}\n{%- if enable_thinking is defined and enable_thinking -%}\n    {{ 'enabled\\n' }}\n{%- else -%}\n    {{ 'disabled\\n' }}\n{%- endif -%}\n{%- if tools is defined and t",
+   "ok": true,
+   "hf": 109,
+   "gguf": 109
+  },
+  {
+   "text": "{%- for message in loop_messages -%}\n    {%- if message.role == 'user' -%}\n        {%- set ns.in_inner = false -%}\n        {%- if ns.in_tool -%}\n            {{ tool_output_end_token }}\n            {%-",
+   "ok": true,
+   "hf": 1942,
+   "gguf": 1942
+  }
+ ]
+}

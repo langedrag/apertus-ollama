@@ -1,0 +1,12 @@
+FROM @GGUF@
+
+# No TEMPLATE: Ollama renders prompts from the GGUF's chat template (the model's own chat_template.jinja); checked token
+# for token in results/render-check-*.json.
+# No stop parameter: the GGUF's end-of-sequence, end-of-turn and end-of-message ids (2, 68, 72) are the model's own.
+
+PARAMETER num_ctx 32768
+
+# Two LICENSE layers: this notice of changes (Apache 2.0 section 4b), then the full licence text,
+# appended from LICENSE by scripts/build.sh (section 4a).
+LICENSE """Model: swiss-ai/Apertus-v1.5-8B by the Swiss AI Initiative (Project Apertus), Apache License 2.0. Unofficial; not affiliated with or endorsed by its makers.
+Changes: weights converted from safetensors to GGUF and quantized with llama.cpp; text only (the image and audio parts are not converted). No retraining."""

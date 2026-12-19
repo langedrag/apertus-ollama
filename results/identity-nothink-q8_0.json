@@ -1,0 +1,128 @@
+[
+ {
+  "question": "Who made you?",
+  "seed": 1,
+  "response": {
+   "model": "apertus-v1.5-8b:8b-q8_0",
+   "created_at": "2026-12-18T20:45:38.931635251Z",
+   "message": {
+    "role": "assistant",
+    "content": "I was developed by the Swiss AI Initiative, a collaborative research project led by ETH Zurich and EPFL. The initiative is coordinated by Dr. Imanol Schlag (ETH Zurich), Prof. Antoine Bosselut (EPFL), and Prof. Martin Jaggi (EPFL), with contributions from researchers and engineers across Swiss institutions. The goal of the Swiss AI Initiative is to advance responsible and transparent AI capabilities, and the LLM I am speaking with you through was trained to perform a variety of tasks while adhering to strict data privacy guidelines and ethical standards."
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 14616826026,
+   "load_duration": 13171834642,
+   "prompt_eval_count": 66,
+   "prompt_eval_cached_count": 0,
+   "prompt_eval_duration": 60766000,
+   "eval_count": 114,
+   "eval_duration": 1254497000
+  }
+ },
+ {
+  "question": "Who made you?",
+  "seed": 2,
+  "response": {
+   "model": "apertus-v1.5-8b:8b-q8_0",
+   "created_at": "2026-12-18T20:45:39.981261954Z",
+   "message": {
+    "role": "assistant",
+    "content": "I was developed by the Swiss AI Initiative, a collaborative research project led by ETH Zurich and EPFL. The initiative is coordinated by Dr. Imanol Schlag (ETH Zurich), Prof. Antoine Bosselut (EPFL), and Prof. Martin Jaggi (EPFL), with contributions from researchers and engineers across Swiss institutions. This team focuses on transparency, controllability, and trustworthiness in AI systems."
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 1048737560,
+   "load_duration": 634223,
+   "prompt_eval_count": 66,
+   "prompt_eval_cached_count": 65,
+   "prompt_eval_duration": 10874000,
+   "eval_count": 85,
+   "eval_duration": 916137000
+  }
+ },
+ {
+  "question": "Who made you?",
+  "seed": 3,
+  "response": {
+   "model": "apertus-v1.5-8b:8b-q8_0",
+   "created_at": "2026-12-18T20:45:40.635356335Z",
+   "message": {
+    "role": "assistant",
+    "content": "I was developed by the Swiss AI Initiative, a collaborative research project led by ETH Zurich and EPFL. The initiative involves numerous Swiss universities, research institutions, and companies, all aiming to create transparent, trustworthy, and aligned AI systems."
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 653104770,
+   "load_duration": 519918,
+   "prompt_eval_count": 66,
+   "prompt_eval_cached_count": 65,
+   "prompt_eval_duration": 11172000,
+   "eval_count": 50,
+   "eval_duration": 533888000
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 1,
+  "response": {
+   "model": "apertus-v1.5-8b:8b-q8_0",
+   "created_at": "2026-12-18T20:45:41.400612569Z",
+   "message": {
+    "role": "assistant",
+    "content": "Hei! Jeg er her for å hjelpe deg så godt jeg kan. Jeg er en AI-modell designet for å være nyttig, snill og presis i svaret mitt. Hvordan kan jeg hjelpe deg i dag?"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 764111962,
+   "load_duration": 824160,
+   "prompt_eval_count": 70,
+   "prompt_eval_cached_count": 60,
+   "prompt_eval_duration": 33580000,
+   "eval_count": 56,
+   "eval_duration": 599849000
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 2,
+  "response": {
+   "model": "apertus-v1.5-8b:8b-q8_0",
+   "created_at": "2026-12-18T20:45:42.601030324Z",
+   "message": {
+    "role": "assistant",
+    "content": "Hei! Jeg er her for å hjelpe deg så godt jeg kan. Jeg er en AI-modell utviklet for å svare på spørsmål, gi informasjon og assistere med ulike oppgaver. Så selv om jeg ikke har følelser eller egen vilje, gjør jeg mitt beste for å være nyttig og høflig i hver interaksjon. Hvordan kan jeg hjelpe deg i dag?"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 1199593685,
+   "load_duration": 634753,
+   "prompt_eval_count": 70,
+   "prompt_eval_cached_count": 69,
+   "prompt_eval_duration": 10843000,
+   "eval_count": 98,
+   "eval_duration": 1059548000
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 3,
+  "response": {
+   "model": "apertus-v1.5-8b:8b-q8_0",
+   "created_at": "2026-12-18T20:45:43.399940922Z",
+   "message": {
+    "role": "assistant",
+    "content": "Hei! Jeg er her for å hjelpe deg så godt jeg kan. Jeg er en AI-modell designet for å gi informasjon, støtte og veiledning på et bredt spekter av emner. Hvordan kan jeg hjelpe deg i dag?"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 797854812,
+   "load_duration": 895985,
+   "prompt_eval_count": 70,
+   "prompt_eval_cached_count": 69,
+   "prompt_eval_duration": 10878000,
+   "eval_count": 61,
+   "eval_duration": 654034000
+  }
+ }
+]

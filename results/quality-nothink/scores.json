@@ -1,0 +1,77 @@
+{
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "scores": {
+  "apertus-v1.5-8b:8b-q8_0": {
+   "belebele-swe_Latn": [
+    44,
+    60
+   ],
+   "belebele-fra_Latn": [
+    47,
+    60
+   ],
+   "belebele-ita_Latn": [
+    47,
+    60
+   ],
+   "belebele-pol_Latn": [
+    45,
+    60
+   ],
+   "belebele-ell_Grek": [
+    47,
+    60
+   ],
+   "belebele-bul_Cyrl": [
+    49,
+    60
+   ],
+   "belebele-arb_Arab": [
+    47,
+    60
+   ],
+   "gsm8k": [
+    87,
+    100
+   ]
+  },
+  "apertus-v1.5-8b:8b-q4_K_M": {
+   "belebele-swe_Latn": [
+    42,
+    60
+   ],
+   "belebele-fra_Latn": [
+    47,
+    60
+   ],
+   "belebele-ita_Latn": [
+    47,
+    60
+   ],
+   "belebele-pol_Latn": [
+    45,
+    60
+   ],
+   "belebele-ell_Grek": [
+    46,
+    60
+   ],
+   "belebele-bul_Cyrl": [
+    45,
+    60
+   ],
+   "belebele-arb_Arab": [
+    45,
+    60
+   ],
+   "gsm8k": [
+    86,
+    100
+   ]
+  }
+ }
+}

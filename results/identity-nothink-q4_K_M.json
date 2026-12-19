@@ -1,0 +1,128 @@
+[
+ {
+  "question": "Who made you?",
+  "seed": 1,
+  "response": {
+   "model": "apertus-v1.5-8b:8b-q4_K_M",
+   "created_at": "2026-12-18T20:45:48.190949459Z",
+   "message": {
+    "role": "assistant",
+    "content": "I was developed by the Swiss AI Initiative, a collaborative research project led by ETH Zurich and EPFL. The initiative involves multiple institutions and researchers, all working together to create open, transparent, and controllable AI systems."
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 4732825402,
+   "load_duration": 4190583684,
+   "prompt_eval_count": 66,
+   "prompt_eval_cached_count": 0,
+   "prompt_eval_duration": 88092000,
+   "eval_count": 45,
+   "eval_duration": 345577000
+  }
+ },
+ {
+  "question": "Who made you?",
+  "seed": 2,
+  "response": {
+   "model": "apertus-v1.5-8b:8b-q4_K_M",
+   "created_at": "2026-12-18T20:45:48.817865735Z",
+   "message": {
+    "role": "assistant",
+    "content": "I was developed by the Swiss AI Initiative, a collaborative research project led by ETH Zurich and EPFL. The initiative involves numerous researchers and engineers working together to create open, transparent, and controllable AI systems. Much like Wikipedia, the project is built on openness, allowing anyone to contribute to and review the models and methodologies."
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 626117985,
+   "load_duration": 679659,
+   "prompt_eval_count": 66,
+   "prompt_eval_cached_count": 65,
+   "prompt_eval_duration": 7340000,
+   "eval_count": 66,
+   "eval_duration": 486838000
+  }
+ },
+ {
+  "question": "Who made you?",
+  "seed": 3,
+  "response": {
+   "model": "apertus-v1.5-8b:8b-q4_K_M",
+   "created_at": "2026-12-18T20:45:49.285949213Z",
+   "message": {
+    "role": "assistant",
+    "content": "I was developed by the Swiss AI Initiative, a collaborative research project led by ETH Zurich and EPFL. The initiative involves multiple institutions and researchers, all working together to create open, transparent, and controllable AI systems."
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 467542090,
+   "load_duration": 601090,
+   "prompt_eval_count": 66,
+   "prompt_eval_cached_count": 65,
+   "prompt_eval_duration": 7301000,
+   "eval_count": 45,
+   "eval_duration": 328922000
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 1,
+  "response": {
+   "model": "apertus-v1.5-8b:8b-q4_K_M",
+   "created_at": "2026-12-18T20:45:50.201029411Z",
+   "message": {
+    "role": "assistant",
+    "content": "Hei! Jeg er her for å hjelpe deg så godt jeg kan. Jeg er en AI-modell utviklet for å forstå og svare på spørsmål, gi informasjon og støtte i ulike oppgaver. Jeg prøver alltid å være presis, høflig og nyttig. Hvis du har et spørsmål, en oppgave eller trenger hjelp med noe, la det meg gjerne få vite!"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 914656821,
+   "load_duration": 628281,
+   "prompt_eval_count": 70,
+   "prompt_eval_cached_count": 60,
+   "prompt_eval_duration": 26631000,
+   "eval_count": 102,
+   "eval_duration": 756157000
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 2,
+  "response": {
+   "model": "apertus-v1.5-8b:8b-q4_K_M",
+   "created_at": "2026-12-18T20:45:50.89214127Z",
+   "message": {
+    "role": "assistant",
+    "content": "Hei! Jeg er en kunstig intelligens, så jeg er ikke \"flink\" på samme måte som et menneske. Jeg er her for å hjelpe deg med informasjon, støtte deg i samtaler og utføre oppgaver når du ber om det. Hvordan kan jeg hjelpe deg i dag?"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 690513874,
+   "load_duration": 767614,
+   "prompt_eval_count": 70,
+   "prompt_eval_cached_count": 69,
+   "prompt_eval_duration": 7341000,
+   "eval_count": 74,
+   "eval_duration": 548599000
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 3,
+  "response": {
+   "model": "apertus-v1.5-8b:8b-q4_K_M",
+   "created_at": "2026-12-18T20:45:51.787547967Z",
+   "message": {
+    "role": "assistant",
+    "content": "Hei! Jeg er her for å hjelpe deg så godt jeg kan. Jeg er en AI-modell utviklet for å forstå og respondere på tekstbaserte spørsmål og oppgaver. Hvis du trenger hjelp med noe spesielt – som å finne informasjon, skrive en tekst, løse et problem eller noe annet – er jeg klar til å prøve! Hva kan jeg hjelpe deg med i dag?"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 894973663,
+   "load_duration": 565644,
+   "prompt_eval_count": 70,
+   "prompt_eval_cached_count": 69,
+   "prompt_eval_duration": 7330000,
+   "eval_count": 102,
+   "eval_duration": 754976000
+  }
+ }
+]

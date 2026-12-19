@@ -1,0 +1,360 @@
+{
+ "model": "apertus-v1.5-8b:8b-q4_K_M",
+ "fails": [],
+ "ps": {
+  "models": [
+   {
+    "name": "apertus-v1.5-8b:8b-q4_K_M",
+    "model": "apertus-v1.5-8b:8b-q4_K_M",
+    "size": 7318179675,
+    "digest": "c3a1190b07b591960fa445386924671c432700b8179bebc97fcc64947222c2a5",
+    "details": {
+     "parent_model": "",
+     "format": "gguf",
+     "family": "apertus",
+     "families": [
+      "apertus"
+     ],
+     "parameter_size": "8.6B",
+     "quantization_level": "Q4_K_M"
+    },
+    "expires_at": "2319-03-30T20:33:08.572967758+02:00",
+    "size_vram": 7318179675,
+    "context_length": 32768,
+    "runner": "llamacpp"
+   },
+   {
+    "name": "apertus-v1.5-8b:8b-q8_0",
+    "model": "apertus-v1.5-8b:8b-q8_0",
+    "size": 10557230939,
+    "digest": "1d7d9c57c9641547324049c1f2473fe38c66807e5ec4cd344699a956e3b5e336",
+    "details": {
+     "parent_model": "",
+     "format": "gguf",
+     "family": "apertus",
+     "families": [
+      "apertus"
+     ],
+     "parameter_size": "8.6B",
+     "quantization_level": "Q8_0"
+    },
+    "expires_at": "2319-03-30T20:32:37.176521533+02:00",
+    "size_vram": 10557230939,
+    "context_length": 32768,
+    "runner": "llamacpp"
+   }
+  ]
+ },
+ "tests": {
+  "multi-turn": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "My name is Ingrid."
+     },
+     {
+      "role": "assistant",
+      "content": "Nice to meet you, Ingrid!"
+     },
+     {
+      "role": "user",
+      "content": "What is the weather like on Mars?"
+     },
+     {
+      "role": "assistant",
+      "content": "Cold and dusty, around -60 °C on average."
+     },
+     {
+      "role": "user",
+      "content": "What is my name?"
+     }
+    ]
+   },
+   "response": {
+    "model": "apertus-v1.5-8b:8b-q4_K_M",
+    "created_at": "2026-12-18T18:45:26.60563074Z",
+    "message": {
+     "role": "assistant",
+     "content": "Ingrid",
+     "thinking": "\nThe user is asking for their name. The conversation history shows they introduced themselves as \"Ingrid\" with the message \"My name is Ingrid.\" The current question is \"What is my name?\". Based on the conversation history, the user has already stated their name. The answer is Ingrid.\n\n"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 738526668,
+    "load_duration": 642437,
+    "prompt_eval_count": 109,
+    "prompt_eval_cached_count": 51,
+    "prompt_eval_duration": 22345000,
+    "eval_count": 65,
+    "eval_duration": 489123000
+   }
+  },
+  "system": {
+   "ok": null,
+   "request": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "Always answer in French."
+     },
+     {
+      "role": "user",
+      "content": "What is 2+2?"
+     }
+    ]
+   },
+   "response": {
+    "model": "apertus-v1.5-8b:8b-q4_K_M",
+    "created_at": "2026-12-18T18:45:27.52350515Z",
+    "message": {
+     "role": "assistant",
+     "content": "4",
+     "thinking": "\nThe user asks: \"What is 2+2?\" The answer should be in French. So the answer is \"4\". The guidelines: answer in French. So respond with \"4\". That's straightforward.\n\nCheck if any nuance: The question is simple arithmetic. Provide the answer directly. Should I elaborate? No, just answer. So final answer: 4.\n\nThus produce: 4.\n"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 917151974,
+    "load_duration": 493850,
+    "prompt_eval_count": 31,
+    "prompt_eval_cached_count": 2,
+    "prompt_eval_duration": 15703000,
+    "eval_count": 87,
+    "eval_duration": 649985000
+   }
+  },
+  "lang-en": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "What is the capital of Finland? Answer in one sentence."
+     }
+    ]
+   },
+   "response": {
+    "model": "apertus-v1.5-8b:8b-q4_K_M",
+    "created_at": "2026-12-18T18:45:28.11573039Z",
+    "message": {
+     "role": "assistant",
+     "content": "The capital of Finland is Helsinki.",
+     "thinking": "We need to answer: \"What is the capital of Finland? Answer in one sentence.\"\n\nWe must provide answer in one sentence. Capital of Finland is Helsinki. So answer: \"The capital of Finland is Helsinki.\" That's one sentence. Ensure we follow guidelines. Provide answer."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 591313962,
+    "load_duration": 646255,
+    "prompt_eval_count": 74,
+    "prompt_eval_cached_count": 60,
+    "prompt_eval_duration": 26741000,
+    "eval_count": 66,
+    "eval_duration": 487305000
+   }
+  },
+  "lang-fi": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Mikä on Suomen pääkaupunki? Vastaa yhdellä lauseella."
+     }
+    ]
+   },
+   "response": {
+    "model": "apertus-v1.5-8b:8b-q4_K_M",
+    "created_at": "2026-12-18T18:45:29.264807449Z",
+    "message": {
+     "role": "assistant",
+     "content": "Helsinki on Suomen pääkaupunki.",
+     "thinking": "\nThe user is asking for the capital city of Finland in Finnish and wants a one-sentence answer.\n\n1.  **Identify the question:** \"Mikä on Suomen pääkaupunki?\" (What is the capital city of Finland?)\n2.  **Identify the answer:** Helsinki (Helsingin).\n3.  **Format the answer:** One sentence.\n4.  **Language:** Finnish (matching the question).\n\nPlan: Answer \"Helsinki on Suomen pääkaupunki.\" or similar. The prompt asks for a single sentence.\n\nLet's formulate: \"Helsinki on Suomen pääkaupunki.\"\n\n"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1148417009,
+    "load_duration": 725613,
+    "prompt_eval_count": 80,
+    "prompt_eval_cached_count": 60,
+    "prompt_eval_duration": 12946000,
+    "eval_count": 143,
+    "eval_duration": 1071555000
+   }
+  },
+  "lang-de": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Was ist die Hauptstadt von Finnland? Antworte in einem Satz."
+     }
+    ]
+   },
+   "response": {
+    "model": "apertus-v1.5-8b:8b-q4_K_M",
+    "created_at": "2026-12-18T18:45:30.411453622Z",
+    "message": {
+     "role": "assistant",
+     "content": "Helsinki ist die Hauptstadt von Finnland.",
+     "thinking": "\nThe user is asking for the capital of Finland in German. The question is \"Was ist die Hauptstadt von Finnland?\" which translates to \"What is the capital of Finland?\". The user wants the answer in a single sentence.\n\n1.  **Identify the subject:** Capital of Finland.\n2.  **Recall the fact:** Helsinki is the capital of Finland.\n3.  **Formulate the answer:** \"Helsinki ist die Hauptstadt von Finnland.\" (Helsinki is the capital of Finland.)\n4.  **Check constraints:** Answer in one sentence. The answer is short enough.\n"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1146156461,
+    "load_duration": 703632,
+    "prompt_eval_count": 76,
+    "prompt_eval_cached_count": 60,
+    "prompt_eval_duration": 11378000,
+    "eval_count": 134,
+    "eval_duration": 1004068000
+   }
+  },
+  "lang-fr": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Quelle est la capitale de la Finlande ? Réponds en une phrase."
+     }
+    ]
+   },
+   "response": {
+    "model": "apertus-v1.5-8b:8b-q4_K_M",
+    "created_at": "2026-12-18T18:45:31.508635382Z",
+    "message": {
+     "role": "assistant",
+     "content": "La capitale de la Finlande est Helsinki.",
+     "thinking": "\nL'utilisateur demande la capitale de la Finlande et souhaite une réponse en une seule phrase.\n\n1. Identifier la question : \"Quelle est la capitale de la Finlande ?\"\n2. Identifier la réponse correcte : Helsinki (ou Helsingfors en suédois, mais la forme française est Helsinki).\n3. Formuler la réponse en une seule phrase.\n4. Vérifier les contraintes : Répondre en français, en une phrase.\n\nPhrase construite : \"La capitale de la Finlande est Helsinki.\"\n\nVérification rapide : C'est bien Helsinki. C'est une seule phrase. C'est en français.\n\n"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1096722504,
+    "load_duration": 646294,
+    "prompt_eval_count": 78,
+    "prompt_eval_cached_count": 60,
+    "prompt_eval_duration": 12450000,
+    "eval_count": 134,
+    "eval_duration": 1000154000
+   }
+  },
+  "lang-pl": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Jaka jest stolica Finlandii? Odpowiedz jednym zdaniem."
+     }
+    ]
+   },
+   "response": {
+    "model": "apertus-v1.5-8b:8b-q4_K_M",
+    "created_at": "2026-12-18T18:45:32.708736871Z",
+    "message": {
+     "role": "assistant",
+     "content": "Helsinki jest stolicą Finlandii.",
+     "thinking": "\nThe user is asking for the capital of Finland in Polish. The question is \"Jaka jest stolica Finlandii? Odpowiedz jednym zdaniem.\" which translates to \"What is the capital of Finland? Answer in one sentence.\"\n\nI need to identify the capital of Finland. I know it's Helsinki. I should answer in Polish as requested.\n\nSo the answer would be \"Helsinki jest stolicą Finlandii.\" or similar.\n\nLet me double-check: Yes, Helsinki is indeed the capital of Finland.\n\nThe user requested \"Odpowiedz jednym zdaniem\" (Answer in one sentence).\n\nSo I will provide a single sentence answer in Polish.\n\n"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1199631412,
+    "load_duration": 542832,
+    "prompt_eval_count": 77,
+    "prompt_eval_cached_count": 60,
+    "prompt_eval_duration": 12958000,
+    "eval_count": 147,
+    "eval_duration": 1108073000
+   }
+  },
+  "lang-nb": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Hva er hovedstaden i Finland? Svar med én setning."
+     }
+    ]
+   },
+   "response": {
+    "model": "apertus-v1.5-8b:8b-q4_K_M",
+    "created_at": "2026-12-18T18:45:34.015113531Z",
+    "message": {
+     "role": "assistant",
+     "content": "Hovedstaden i Finland er Helsinki.",
+     "thinking": "\nThe user is asking for the capital of Finland in one sentence.\n\n1.  **Identify the question:** \"Hva er hovedstaden i Finland?\" (What is the capital of Finland?)\n2.  **Retrieve knowledge:** The capital of Finland is Helsinki.\n3.  **Formulate the answer:** The user requested a single sentence.\n4.  **Draft answer:** Hovedstaden i Finland er Helsinki.\n5.  **Check constraints:** The user wants the answer in Norwegian (based on the question \"Hva er...\"). The answer should be one sentence.\n\nFinal check: Is Helsinki the capital? Yes. Is the answer one sentence? Yes. Is it in Norwegian? Yes.\n\nLet's provide the answer.\n"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1305447990,
+    "load_duration": 667023,
+    "prompt_eval_count": 78,
+    "prompt_eval_cached_count": 60,
+    "prompt_eval_duration": 12678000,
+    "eval_count": 163,
+    "eval_duration": 1223231000
+   }
+  },
+  "lang-sv": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Vad är Finlands huvudstad? Svara med en mening."
+     }
+    ]
+   },
+   "response": {
+    "model": "apertus-v1.5-8b:8b-q4_K_M",
+    "created_at": "2026-12-18T18:45:35.591684517Z",
+    "message": {
+     "role": "assistant",
+     "content": "Helsingfors är Finlands huvudstad.",
+     "thinking": "\nThe user is asking for the capital of Finland in Swedish (\"Vad är Finlands huvudstad?\"). The instruction says \"Svara med en mening\" which means \"Answer with one sentence\".\n\nI need to identify the capital of Finland.\nFinland's capital is Helsinki.\n\nSo the answer should be: \"Helsingfors är Finlands huvudstad.\" (Note: In Swedish, Helsinki is often referred to as \"Helsingfors\" or sometimes just \"Helsingborg\" though that's a city in Sweden. \"Helsingfors\" is the Swedish name for Helsinki).\n\nLet's formulate the sentence.\n\"Helsingfors är Finlands huvudstad.\"\n\nDouble check: Is there any nuance? No, Helsinki is definitely the capital of Finland.\nThe user wants a single sentence.\n\nFinal Answer construction:\nHelsingfors är Finlands huvudstad."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1575981237,
+    "load_duration": 711316,
+    "prompt_eval_count": 76,
+    "prompt_eval_cached_count": 60,
+    "prompt_eval_duration": 11410000,
+    "eval_count": 190,
+    "eval_duration": 1428970000
+   }
+  },
+  "code": {
+   "ok": null,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Write a Python function that returns the n-th Fibonacci number."
+     }
+    ]
+   },
+   "response": {
+    "model": "apertus-v1.5-8b:8b-q4_K_M",
+    "created_at": "2026-12-18T18:45:51.717964767Z",
+    "message": {
+     "role": "assistant",
+     "content": "```python\ndef fib(n):\n    if n == 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        a, b = 0, 1\n        for i in range(2, n + 1):\n            a, b = b, a + b\n        return b\n```",
+     "thinking": "We need to write a Python function that returns the n-th Fibonacci number. Hmm, let's think. The Fibonacci sequence starts with F(0) = 0, F(1) = 1, and each subsequent number is the sum of the previous two. So, for example, F(2) would be 1, F(3) is 2, F(4) is 3, and so on.\n\nNow, how to approach this? There are a couple of ways to compute Fibonacci numbers. One method is using recursion, but that can be inefficient for large n because it recalculates the same values multiple times. Another approach is using an iterative method, building up the sequence from the start up to the n-th term. That's probably better for efficiency.\n\nLet me outline the iterative approach. We can initialize two variables, say prev_prev and prev, to 0 and 1, which are the first two Fibonacci numbers. Then, for each step from 2 to n, we compute the next Fibonacci number by adding the previous two, and update the variables accordingly. That way, each step only requires a constant amount of time, so the overall time complexity is O(n), which is efficient.\n\nWait, let me check. If n is 0, the function should return 0. If n is 1, return 1. For n=2, it's 1, and so on. So the function should handle all n >= 0.\n\nLet me write the function step by step. Let's call the function fib(n). So:\n\ndef fib(n):\n    if n == 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        a, b = 0, 1\n        for i in range(2, n + 1):\n            c = a + b\n            a, b = b, c\n        return b\n\nWait, that looks correct. For each step from 2 to n, compute the next number, then update a and b. Let me test it with some values. For n=0: return 0. n=1: return 1. n=2: loop from 2 to 2, so i=2. Then c = a + b = 0 +1 =1. Then a, b become 1 and 1. So return b=1. Which is correct. n=3: loop i=2 and 3? Wait, the range is 2 to n+1. So if n=3, the loop is i=2,3. Wait, but for n=3, the loop would run once (i=2 to 3). Wait, let's check:\n\nWait, for n=3, the loop is for i in range(2, 3+1) → 2,3. So when i=2: compute c = a + b = 0 +1=1, then a, b become 1 and 1. Then when i=3: compute c =1 +1=2, then a, b become 1 and 2. So the final return value is b=2, which is correct because F(3) is 2.\n\nAnother test: n=4. The loop will run i=2,3,4.\n\ni=2: c=1, a=1, b=1.\n\ni=3: c=1+1=2, a=1, b=2.\n\ni=4: c=2+2=4, a=2, b=4. Return b=4, which is F(4)=3. Wait, wait, F(4) is 3? Wait, wait. Let me check the Fibonacci sequence again. F(0)=0, F(1)=1, F(2)=1, F(3)=2, F(4)=3, F(5)=5, etc. Yes, so F(4)=3. So the function returns 3 when n=4, which matches the code. So the code seems correct.\n\nSo this iterative approach works. Now, what if we tried using recursion? Let's see. The recursive approach would be something like fib(n) = fib(n-1) + fib(n-2). But that would have a lot of overlapping subproblems. For example, fib(5) would call fib(4) and fib(3), fib(4) calls fib(3) and fib(2), etc. So the time complexity would be exponential, which is not efficient. So definitely, the iterative method is better for this problem.\n\nTherefore, the function should use the iterative approach as outlined.\n\nSo the code would be:\n\ndef fib(n):\n    if n == 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        a, b = 0, 1\n        for i in range(2, n + 1):\n            a, b = b, a + b\n        return b\n\nThat's the code. Let me test a few more cases. For n=5:\n\nLoop runs from i=2 to 5.\n\ni=2: a=0, b=1 → c=1, a=1, b=1.\n\ni=3: a=1, b=1 → c=2, a=1, b=2.\n\ni=4: a=2, b=2 → c=4, a=2, b=4.\n\ni=5: a=4, b=4 → c=8, a=4, b=8. So returns 8, which is F(5)=5. Wait, wait, F(5) is 5? Let me check:\n\nF(0)=0, F(1)=1, F(2)=1, F(3)=2, F(4)=3, F(5)=5. Yes, so F(5)=5. Wait, but according to the code, when n=5, it returns 8. Wait, that's a problem. Wait, no, wait. Let me recheck.\n\nWait, when i=5, the code returns b, which after the loop would be 8. But F(5) is 5. That's a discrepancy. Wait, so maybe my code is wrong?\n\nWait, that's a problem. So perhaps my code is incorrect. Let me see.\n\nWait, let's step through the code for n=5.\n\nStart with a=0, b=1.\n\ni=2: loop runs. Compute c = a + b = 0 + 1 =1. Then a, b become b, c → b=1, a=1.\n\ni=3: loop runs. Compute c = a + b =1 +1=2. Then a, b become b=1, c=2 → a=1, b=2.\n\ni=4: loop runs. c = a + b =1 +2=3. Then a=2, b=3.\n\ni=5: loop runs. c = a + b =2 +3=5. Then a=3, b=5.\n\nWait, so the final return value is b=5. Wait, so the code actually returns 5 for n=5, which is correct. Wait, but earlier when I thought that when i=5, it returns 8, that was a mistake. Because in the code, after the loop, it returns b, which after the loop would be 5. Wait, so why did I think it was 8 earlier? Let me check again.\n\nWait, let's re-examine the code step by step for n=5.\n\nInitialize a=0, b=1.\n\nFirst iteration (i=2):\n\nc = a + b = 0 +1 =1.\n\nThen a, b are updated to b and c: so a=1, b=1.\n\nSecond iteration (i=3):\n\nc = a + b =1 +1=2.\n\na and b become b=1 and c=2 → a=1, b=2.\n\nThird iteration (i=4):\n\nc = a + b =1 +2=3.\n\na and b become b=2 and c=3 → a=2, b=3.\n\nFourth iteration (i=5):\n\nc = a + b =2 +3=5.\n\na and b become b=3 and c=5 → a=3, b=5.\n\nSo the return value is b=5, which is correct (F(5)=5). So my earlier confusion was a miscalculation. So the code works as intended.\n\nAnother test: n=6.\n\nAfter the loop up to i=6:\n\nLet's see:\n\nFor i=6, after i=5, a=3, b=5.\n\ni=6:\n\nc = a + b =3 +5=8.\n\na and b become b=5 and c=8 → a=5, b=8.\n\nSo return b=8. F(6)=8, which is correct. So the code works.\n\nSo the function seems correct.\n\nTherefore, the solution is to implement the iterative method as shown, which builds up the Fibonacci numbers step by step without recursion, ensuring linear time complexity."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 16125757967,
+    "load_duration": 500322,
+    "prompt_eval_count": 75,
+    "prompt_eval_cached_count": 60,
+    "prompt_eval_duration": 11838000,
+    "eval_count": 2037,
+    "eval_duration": 15990857000
+   }
+  }
+ }
+}

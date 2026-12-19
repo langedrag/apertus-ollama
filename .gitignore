@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Build inputs and outputs (large; see README)
+*.gguf
+*.safetensors
+/Apertus-v1.5-8B/
+/llama.cpp/
+/venv/
+/datasets/
+/build.log
+/results/*.log
+/results/show-*.json

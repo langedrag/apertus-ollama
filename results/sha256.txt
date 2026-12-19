@@ -1,0 +1,6 @@
+97ec675423e2fd417c49db322b6dc08ccfc2183c144077538fdfc640784f0bfe  apertus-v1.5-8b-bf16.gguf
+f090029372393d5372431293e12a11e9fa4c5326b55ca2fd01f5eb11791d83a2  apertus-v1.5-8b-Q4_K_M.gguf
+8be5b7906077ec598b11fd21d7639b49596a79c100a980fa6ec8b0e05aa1f383  apertus-v1.5-8b-Q8_0.gguf
+-rw-rw-r-- 1 claude claude  5375120640 Dec 18 19:32 apertus-v1.5-8b-Q4_K_M.gguf
+-rw-rw-r-- 1 claude claude  9160480000 Dec 18 19:34 apertus-v1.5-8b-Q8_0.gguf
+-rw-rw-r-- 1 claude claude 17231232192 Dec 18 19:29 apertus-v1.5-8b-bf16.gguf
