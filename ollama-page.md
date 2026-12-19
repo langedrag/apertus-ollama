@@ -27,7 +27,7 @@ ollama run langedrag/apertus-v1.5-8b:8b-q4_K_M       # Q4_K_M, 5.4 GB file, for 
 - **Source:** the official weights, `swiss-ai/Apertus-v1.5-8B` revision `1519de0a`. Licence: Apache 2.0, and the makers' usage policy; both are included in full.
 - **Changed:** the weights were converted to GGUF and quantized to Q8_0 (9.2 GB) and Q4_K_M (5.4 GB). The result was checked to split text exactly like the original tokenizer (116 of 116 test texts) and to build the same prompt as the model's own chat template.
 - **Not changed:** there was no extra training. The chat template is the model's own, with its default system prompt. Image and audio inputs are not converted.
-- **Settings:** context 32,768 tokens (the model allows 262,144), no sampling values, no system prompt of our own.
+- **Settings:** context 32,768 tokens (the model allows 262,144), no sampling values, no system prompt added.
 - **Needs:** Ollama 0.40.24 or newer (an older Ollama predates llama.cpp's Apertus support).
 
 ### Thinking

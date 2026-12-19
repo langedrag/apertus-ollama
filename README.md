@@ -113,7 +113,7 @@ sizes, pre-tokenizer, the three end ids), Q4_K_M and Q8_0 with a tokenizer check
 the hashes exist. It stops when less than 30 GB of disk are free.
 
 Ollama settings (`Modelfile.in`): context 32768 tokens, no sampling values, no stop parameter (the GGUF's end tokens),
-no system prompt of our own (the template's default stays).
+no system prompt added (the template's default stays).
 
 Built twice from the script on 2026-12-18 (build 2 in a separate folder, under other Ollama tag names): all three files had the same sha256 both times.
 
