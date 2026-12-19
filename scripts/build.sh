@@ -42,7 +42,7 @@ for q in Q4_K_M Q8_0; do
   case $q in Q4_K_M) t=$TAG-q4_K_M ;; Q8_0) t=$TAG-q8_0 ;; esac
   log "3 ollama create $t"; disk
   sed "s|@GGUF@|$PWD/$OUT-$q.gguf|" Modelfile.in > Modelfile.$q
-  { printf 'LICENSE """'; cat LICENSE; printf '"""\n'; } >> Modelfile.$q
+  for f in LICENSE USAGE_POLICY.txt; do { printf 'LICENSE """'; cat $f; printf '"""\n'; } >> Modelfile.$q; done
   ollama create $t -f Modelfile.$q > results/create-$q.log 2>&1
   curl -s localhost:11434/api/show -d "{\"model\":\"$t\"}" > results/show-$q.json
   python -c "import json,sys; d=json.load(open('results/show-$q.json')); print('capabilities', d.get('capabilities'))"

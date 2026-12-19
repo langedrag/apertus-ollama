@@ -6,7 +6,11 @@ FROM @GGUF@
 
 PARAMETER num_ctx 32768
 
-# Two LICENSE layers: this notice of changes (Apache 2.0 section 4b), then the full licence text,
-# appended from LICENSE by scripts/build.sh (section 4a).
-LICENSE """Model: swiss-ai/Apertus-v1.5-8B by the Swiss AI Initiative (Project Apertus), Apache License 2.0. Unofficial; not affiliated with or endorsed by its makers.
-Changes: weights converted from safetensors to GGUF and quantized with llama.cpp; text only (the image and audio parts are not converted). No retraining."""
+# Three LICENSE layers: this notice (what was changed, Apache 2.0 section 4b; the usage policy as a condition), then two
+# full texts appended by scripts/build.sh: LICENSE (Apache 2.0, section 4a) and USAGE_POLICY.txt (the makers', word for word).
+LICENSE """Model: swiss-ai/Apertus-v1.5-8B by the Swiss AI Initiative (ETH Zurich, EPFL and CSCS), Apache License 2.0. Unofficial; not affiliated with or endorsed by its makers.
+Changes: weights converted from safetensors to GGUF and quantized with llama.cpp; text only (the image and audio parts are not converted). No retraining.
+Condition: you may download, use or pass on this package only if you accept the Apertus LLM Acceptable Use Policy (AUP) v1.5 of July 14, 2026, included here in full. Ollama cannot ask you, so accept it before you download: sign in at https://huggingface.co/swiss-ai/Apertus-v1.5-8B, read the policy and agree to it there. If you do not accept it, do not download or use this package.
+If you use the model: you agree to indemnify ETH Zurich and EPFL against claims by others that arise from your use, and you answer yourself for the personal data you process with it.
+If you pass the model on, for example as a copy or a conversion like this one: you must also give each recipient the policy in force at that time, let them have the model only after they accept it by an express act, and bind them by contract to do the same with anyone they pass it to.
+This is a summary; the policy's own words apply."""

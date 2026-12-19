@@ -9,9 +9,31 @@ graphics cards). It also holds the tests and their results. The package is text 
 original are not converted. Ready to run: [ollama.com/langedrag/apertus-v1.5-8b](https://ollama.com/langedrag/apertus-v1.5-8b), whose text is in `ollama-page.md`; or build it yourself
 (see Build).
 
-Unofficial: not affiliated with or endorsed by the Swiss AI Initiative. Model and scripts are Apache 2.0. Built and tested
+Unofficial: not affiliated with or endorsed by the Swiss AI Initiative. The scripts are Apache 2.0; the model is Apache 2.0
+and comes with its makers' usage policy, which you must accept before you use it (next section). Built and tested
 on 2026-12-18 on Ubuntu 24.04, an NVIDIA RTX 3090 (24 GB) and Ollama 0.40.24, with flash attention on and the KV cache at
 q8_0 (`OLLAMA_FLASH_ATTENTION=1`, `OLLAMA_KV_CACHE_TYPE=q8_0`; server log: `--flash-attn on`, `--cache-type-k q8_0`).
+
+## The usage policy: using Apertus, and passing it on
+
+The makers ask everyone who downloads Apertus to accept the Apertus LLM Acceptable Use Policy (AUP) v1.5 of July 14, 2026:
+[their PDF](https://github.com/swiss-ai/apertus-legal/blob/main/apertus_1.5/USAGE_POLICY.pdf), the same words in
+`USAGE_POLICY.txt`. It names no forbidden uses. What it asks depends on what you do (a summary; the policy's words apply):
+
+| You | What the policy asks |
+|---|---|
+| **use the model** (run it, or call it from your own program) | Indemnify ETH Zurich and EPFL against claims by others that arise from your use. Answer yourself, as independent controller, for personal data the model contains or generates. It advises applying the makers' output filter every six months; the model card says none is provided yet (read 2026-12-19). |
+| **pass the model on** (a copy, a conversion like this one) | All of the above, and for each recipient: (a) give them the policy in force at that time, (b) let them have the model only after they accept it "by an express act of assent", (c) bind them by contract to do the same. |
+
+**Accept it before you download:** sign in at
+[huggingface.co/swiss-ai/Apertus-v1.5-8B](https://huggingface.co/swiss-ai/Apertus-v1.5-8B), read the policy and agree to it
+there; that page also shares your email and username with the makers. If you do not accept the policy, do not download or
+use the Ollama package.
+
+**How this project follows it.** It passes the model on, so (a) to (c) bind it. The Ollama package carries the policy in
+full and makes accepting it, and passing the same duties on, a condition in its first licence text. **What it cannot do:**
+ollama.com has no step that asks for your agreement or checks it, so (b) rests on you accepting at the makers' page first.
+Building from the scripts here has no such gap: the download of the weights itself asks you.
 
 ## In short
 
@@ -59,14 +81,15 @@ As with any language model:
    Ollama 0.40.24 pins b13448. Ollama 0.40.11 pins b11845 and llama.cpp b13338 predates the merge by 440 commits: neither was tried.
 6. **The context is 32768 tokens in `Modelfile.in`**, the model's maximum is 262,144; at 262k the KV cache alone would be
    about 34 GB.
-7. **The licence travels with the model.** The model's repository states Apache 2.0 in its metadata and a `LICENSE.txt`.
-   The Ollama model carries a notice of the changes and the full licence text (`Modelfile.in`, `LICENSE`).
+7. **The licence and the usage policy travel with the model.** The model's repository states Apache 2.0 in its metadata and
+   a `LICENSE.txt`, and its download page asks for the usage policy too. The Ollama model carries three texts: a notice of
+   the changes and the policy's conditions (`Modelfile.in`), Apache 2.0 (`LICENSE`) and the policy (`USAGE_POLICY.txt`).
 
 ## Inputs
 
 | Input | Reference |
 |---|---|
-| Model | [`swiss-ai/Apertus-v1.5-8B`](https://huggingface.co/swiss-ai/Apertus-v1.5-8B) revision `1519de0ae7f3d114879291810a58259966f64c99` (gated, automatic: accept the terms and the acceptable-use policy on its page first) |
+| Model | [`swiss-ai/Apertus-v1.5-8B`](https://huggingface.co/swiss-ai/Apertus-v1.5-8B) revision `1519de0ae7f3d114879291810a58259966f64c99` (gated, automatic: accept Apache 2.0 and the usage policy on its page first) |
 | llama.cpp | [`ggml-org/llama.cpp`](https://github.com/ggml-org/llama.cpp) tag `b13448`, commit `3ea58b123c87a5a9f414fd9cd7476092655e6b8f`; CPU build of `llama-quantize`, `llama-tokenize` |
 | Python 3.12 venv | llama.cpp's `requirements/requirements-convert_hf_to_gguf.txt`, `cmake==4.3.2`, `huggingface_hub`; exact versions in `results/pip-freeze.txt` |
 | Belebele | [`facebook/belebele`](https://huggingface.co/datasets/facebook/belebele) revision `7899cdfa4e1e0d733fd77c848e2c273cb1d32be2`, `data/{swe_Latn,fra_Latn,ita_Latn,pol_Latn,ell_Grek,bul_Cyrl,arb_Arab}.jsonl` (CC BY-SA 4.0), 60 items each |
@@ -86,7 +109,7 @@ scripts/build.sh      # needs a local Ollama (0.40.24 or newer) on :11434 for th
 
 `build.sh`: bf16 conversion, header checks (model name, architecture, 32 blocks, `rope.freq_base` 4000000, vocabulary
 sizes, pre-tokenizer, the three end ids), Q4_K_M and Q8_0 with a tokenizer check each, sha256, then `ollama create` from
-`Modelfile.in` with this repository's `LICENSE` appended. The bf16 file (17.2 GB) is deleted once the two quantizations and
+`Modelfile.in` with this repository's `LICENSE` and `USAGE_POLICY.txt` appended. The bf16 file (17.2 GB) is deleted once the two quantizations and
 the hashes exist. It stops when less than 30 GB of disk are free.
 
 Ollama settings (`Modelfile.in`): context 32768 tokens, no sampling values, no stop parameter (the GGUF's end tokens),
@@ -139,8 +162,9 @@ reasoning has not ended, so these figures are a floor, and the run took two hour
   Swiss AI Initiative, a collaborative research project led by ETH Zurich and E…" (`results/identity-nothink-*.json`).
   With thinking on (`results/identity-*.json`), Q4_K_M answered the Swiss AI Initiative 3 of 3 and Q8_0 answered OpenAI
   3 of 3 (seeds 1–3, the same default system prompt that names the Swiss AI Initiative). No run on the original weights
-  was made, so whether the original does the same is not known.
+  was made. The makers' paper ([arXiv 2610.15542v1](https://arxiv.org/abs/2610.15542v1), section 7.2, *Identity*) says their
+  models sometimes claim another provider made them, so the conversion need not be the cause.
 - **What is not tested:** the original weights (transformers does not yet include the architecture), long contexts,
   tool calls, thinking mode beyond the quality runs above, image and audio.
-- Licences: the scripts are Apache 2.0 (`LICENSE`); the model is the Swiss AI Initiative's, Apache 2.0, under its
-  acceptable-use policy; no dataset text is included (the per-item results hold answers and scores only).
+- Licences: the scripts are Apache 2.0 (`LICENSE`); the model is the Swiss AI Initiative's, Apache 2.0 with its usage
+  policy (`USAGE_POLICY.txt`); no dataset text is included (the per-item results hold answers and scores only).
